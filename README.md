@@ -10,17 +10,25 @@ I'm a **Computer Engineering student** who learns by building. I'm interested in
 
 - 🎓 Studying **Computer Engineering**
 - 🌱 Learning through coursework and hands-on side projects
-- 🔭 Currently building **Live Subtitle Translator**
+- 🔭 Currently building **[Live Subtitle Translator](https://github.com/berattmenekse/live-subtitle-translator)**
 - 📫 Always open to learning new tools, frameworks and best practices
 - ⚡ Fun fact: most of my code works, the rest is a learning experience 🙂
 
 ## 🚀 Featured Project
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/project-light.svg" />
-  <img src="assets/project-dark.svg" width="100%" alt="Live Subtitle Translator (coming soon): live, translated subtitles for the audio of any Windows app or browser tab. Local speech recognition, free translation. Built with Rust, Tauri 2, JavaScript and sherpa-onnx." />
-</picture>
+<a href="https://github.com/berattmenekse/live-subtitle-translator">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/project-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/project-light.svg" />
+    <img src="assets/project-dark.svg" width="100%" alt="Live Subtitle Translator: live, translated subtitles for the audio of any Windows app or browser tab. Speech is recognized on your PC. Free translation into 30+ languages. Built with Rust, Tauri 2, JavaScript and sherpa-onnx." />
+  </picture>
+</a>
+
+<p align="center">
+  <a href="https://github.com/berattmenekse/live-subtitle-translator/releases/latest"><img src="https://img.shields.io/github/v/release/berattmenekse/live-subtitle-translator?style=flat-square&color=8b5cf6&label=download" alt="Download the latest release" /></a>
+  <a href="https://github.com/berattmenekse/live-subtitle-translator"><img src="https://img.shields.io/badge/source-GitHub-0891b2?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-30363d?style=flat-square" alt="Windows 10 and 11" />
+</p>
 
 ## 🛠️ Tech Stack
 
@@ -53,7 +61,7 @@ I'm a **Computer Engineering student** who learns by building. I'm interested in
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg" />
-  <img src="assets/languages-dark.svg" width="100%" alt="Languages in my repositories: JavaScript 35.7%, Rust 28.5%, Python 22.2%, CSS 5.7%, HTML 4.2%, PowerShell 2.4%, C++ 1.2%, Other 0.1%" />
+  <img src="assets/languages-dark.svg" width="100%" alt="Languages in my repositories: JavaScript 35.7%, Rust 28.8%, Python 21.8%, CSS 5.6%, HTML 4.1%, PowerShell 2.8%, C++ 1.1%, Other 0.1%" />
 </picture>
 
 <p align="center">
@@ -65,9 +73,9 @@ I'm a **Computer Engineering student** who learns by building. I'm interested in
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=berattmenekse&bg_color=0d1117&color=9da7b3&title_color=e6edf3&line=8b5cf6&point=22d3ee&area=true&area_color=8b5cf6&border_color=30363d&radius=14&custom_title=Contributions%20in%20the%20last%2030%20days" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=berattmenekse&bg_color=ffffff&color=59636e&title_color=1f2328&line=7c3aed&point=0891b2&area=true&area_color=7c3aed&border_color=d0d7de&radius=14&custom_title=Contributions%20in%20the%20last%2030%20days" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=berattmenekse&bg_color=0d1117&color=9da7b3&title_color=e6edf3&line=8b5cf6&point=22d3ee&area=true&area_color=8b5cf6&border_color=30363d&radius=14&custom_title=Contributions%20in%20the%20last%2030%20days" width="100%" alt="Contribution graph for the last 30 days" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=berattmenekse&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=berattmenekse&theme=github" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=berattmenekse&theme=github_dark" width="100%" alt="Profile summary with a graph of contributions in the last year" />
 </picture>
 
 ## 🐍 Contribution Snake
