@@ -14,7 +14,7 @@ I'm a **Computer Engineering student** who learns by building. I'm interested in
 - 📫 Always open to learning new tools, frameworks and best practices
 - ⚡ Fun fact: most of my code works, the rest is a learning experience 🙂
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <a href="https://github.com/berattmenekse/live-subtitle-translator">
   <picture>
@@ -29,6 +29,12 @@ I'm a **Computer Engineering student** who learns by building. I'm interested in
   <a href="https://github.com/berattmenekse/live-subtitle-translator"><img src="https://img.shields.io/badge/source-GitHub-0891b2?style=flat-square&logo=github&logoColor=white" alt="Source code" /></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-30363d?style=flat-square" alt="Windows 10 and 11" />
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tralume-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/tralume-light.svg" />
+  <img src="assets/tralume-dark.svg" width="100%" alt="Tralume (coming soon): Your voice, any language. Live speech translation in your own cloned voice, on Windows. Built with Python, PyTorch, Rust and Tauri 2." />
+</picture>
 
 ## 🛠️ Tech Stack
 
