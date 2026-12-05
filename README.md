@@ -10,7 +10,7 @@ I'm a **Computer Engineering student** who learns by building. I'm interested in
 
 - 🎓 Studying **Computer Engineering**
 - 🌱 Learning through coursework and hands-on side projects
-- 🔭 Currently building **[Live Subtitle Translator](https://github.com/berattmenekse/live-subtitle-translator)**
+- 🔭 Currently building **Tralume** and **[Live Subtitle Translator](https://github.com/berattmenekse/live-subtitle-translator)**
 - 📫 Always open to learning new tools, frameworks and best practices
 - ⚡ Fun fact: most of my code works, the rest is a learning experience 🙂
 
@@ -52,6 +52,7 @@ I'm a **Computer Engineering student** who learns by building. I'm interested in
 <table>
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=tauri" width="48" height="48" alt="" /><br /><sub><b>Tauri</b></sub></td>
+    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=pytorch" width="48" height="48" alt="" /><br /><sub><b>PyTorch</b></sub></td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="" /><br /><sub><b>Git</b></sub></td>
   </tr>
 </table>
@@ -61,7 +62,7 @@ I'm a **Computer Engineering student** who learns by building. I'm interested in
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/languages-light.svg" />
-  <img src="assets/languages-dark.svg" width="100%" alt="Languages in my repositories: JavaScript 35.7%, Rust 28.8%, Python 21.8%, CSS 5.6%, HTML 4.1%, PowerShell 2.8%, C++ 1.1%, Other 0.1%" />
+  <img src="assets/languages-dark.svg" width="100%" alt="Languages in my repositories: Python 49.2%, JavaScript 23.0%, Rust 16.8%, CSS 5.6%, HTML 3.2%, PowerShell 1.6%, C++ 0.5%, Other under 0.1%" />
 </picture>
 
 <p align="center">
